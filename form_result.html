@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Result - Haleema Zafar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tables.html">Timetable</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="media.html">Media</a></li>
+    </ul>
+    <div class="container">
+        <h2>Data received by the server</h2>
+        <p>The browser sent these name = value pairs:</p>
+        <ul id="out"></ul>
+    </div>
+    <script>
+        const data = new URLSearchParams(location.search);
+        for (const [name, value] of data) {
+            const li = document.createElement("li");
+            li.textContent = name + " = " + value;
+            document.getElementById("out").appendChild(li);
+        }
+    </script>
+</body>
+</html>

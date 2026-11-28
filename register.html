@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form - Haleema Zafar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tables.html">Timetable</a></li>
+        <li><a class="active" href="register.html">Register</a></li>
+        <li><a href="media.html">Media</a></li>
+    </ul>
+
+    <div class="container">
+        <h1>Student Registration Form</h1>
+
+        <form action="form_result.html" method="get">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p><label for="fullname">Full name:</label>
+                   <input type="text" id="fullname" name="fullname" required placeholder="Haleema Zafar"></p>
+                <p><label for="pwd">Password:</label>
+                   <input type="password" id="pwd" name="password" required minlength="6" placeholder="min 6 characters"></p>
+                <p><label for="email">Email:</label>
+                   <input type="email" id="email" name="email" required placeholder="you@example.com"></p>
+                <p><label for="phone">Phone:</label>
+                   <input type="tel" id="phone" name="phone" pattern="[0-9]{4}-[0-9]{7}" title="Format: 0300-1234567" placeholder="0300-1234567"></p>
+                <p><label for="dob">Date of birth:</label>
+                   <input type="date" id="dob" name="dob" required max="2010-12-31"></p>
+                <p><label for="web">Website:</label>
+                   <input type="url" id="web" name="website" placeholder="https://example.com"></p>
+                <p><label for="color">Favourite color:</label>
+                   <input type="color" id="color" name="color" value="#1e7b34"></p>
+                <p><label for="photo">Photo:</label>
+                   <input type="file" id="photo" name="photo" accept="image/*"></p>
+                <p><label>Gender:</label>
+                   <input type="radio" id="male" name="gender" value="male"> <label class="inline-label" for="male">Male</label>
+                   <input type="radio" id="female" name="gender" value="female" checked> <label class="inline-label" for="female">Female</label></p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+                <p><label for="regno">Registration No:</label>
+                   <input type="text" id="regno" name="regno" pattern="[0-9]{7}" maxlength="7" title="Exactly 7 digits" required placeholder="e.g. 2605276" value="2605276"></p>
+                <p><label for="sem">Semester:</label>
+                   <input type="number" id="sem" name="semester" min="1" max="8" value="1"></p>
+                <p><label for="cgpa">Expected CGPA:</label>
+                   <input type="range" id="cgpa" name="cgpa" min="0" max="4" step="0.1" value="3.5"></p>
+                <p><label for="dept">Department:</label>
+                   <input type="text" id="dept" name="department" value="Computer Science" readonly></p>
+                <p><label for="city">City:</label>
+                   <select id="city" name="city">
+                       <option value="isb" selected>Islamabad</option>
+                       <option value="lhr">Lahore</option>
+                       <option value="khi">Karachi</option>
+                   </select></p>
+                <p><label for="prog">Program:</label>
+                   <input list="programs" id="prog" name="program" placeholder="Type or choose">
+                   <datalist id="programs">
+                       <option value="BS Computer Science">
+                       <option value="BS Software Engineering">
+                       <option value="BS Cyber Security">
+                   </datalist></p>
+                <p><label>Interests:</label>
+                   <input type="checkbox" id="i1" name="interest" value="html" checked> <label class="inline-label" for="i1">HTML</label>
+                   <input type="checkbox" id="i2" name="interest" value="css" checked> <label class="inline-label" for="i2">CSS</label>
+                   <input type="checkbox" id="i3" name="interest" value="js"> <label class="inline-label" for="i3">JavaScript</label></p>
+                <p><label class="top-align" for="about">About you:</label>
+                   <textarea id="about" name="about" rows="4" cols="40" maxlength="300" placeholder="Write a few lines about yourself"></textarea></p>
+            </fieldset>
+            <input type="hidden" name="form_id" value="registration">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit as POST in new tab" formmethod="post" formtarget="_blank">
+        </form>
+    </div>
+</body>
+</html>

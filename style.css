@@ -1,0 +1,221 @@
+/* External Stylesheet for Lab 10 - Task 5 (Haleema Zafar - 2605276) */
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f8ff;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Navigation Bar from ul list */
+ul.nav {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #1e7b34;
+}
+
+ul.nav a {
+    display: block;
+    color: white;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul.nav a:hover {
+    background-color: #145a26;
+}
+
+ul.nav a.active {
+    background-color: #0d3d19;
+}
+
+/* Main Content Container */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+/* Headings */
+h1 {
+    color: darkgreen;
+    border-bottom: 3px solid #1e7b34;
+    padding-bottom: 8px;
+}
+
+#main-title {
+    color: navy;
+    text-align: center;
+}
+
+.highlight-red {
+    color: red;
+}
+
+h2 {
+    color: #1e7b34;
+    margin-top: 24px;
+}
+
+h3 {
+    color: #145a26;
+}
+
+/* Links */
+a:link { color: #1e7b34; }
+a:visited { color: purple; }
+a:hover { color: darkred; text-decoration: underline; }
+a:active { color: orange; }
+
+/* Override nav link colors so LoVe HAte doesn't override white nav text */
+ul.nav a:link, ul.nav a:visited { color: white; text-decoration: none; }
+ul.nav a:hover { color: white; background-color: #145a26; text-decoration: none; }
+ul.nav a.active { color: white; background-color: #0d3d19; }
+
+.center-text {
+    text-align: center;
+}
+
+/* Figure and Media */
+figure {
+    text-align: center;
+    margin: 20px auto;
+}
+
+figure img {
+    border-radius: 8px;
+    border: 2px solid #1e7b34;
+}
+
+canvas, svg, iframe {
+    border: 1px solid #333333;
+    border-radius: 4px;
+    max-width: 100%;
+}
+
+/* Tables (Timetable) */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+}
+
+caption {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px;
+    color: #1e7b34;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+thead {
+    background-color: #1e7b34;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f9f3;
+}
+
+tbody tr:hover {
+    background-color: #ffe9a8;
+}
+
+tfoot td {
+    background-color: #eeeeee;
+    font-style: italic;
+}
+
+/* Boxes on Timetable Page */
+.box {
+    background-color: #e8f5e9;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-left: 6px solid #1e7b34;
+    border-radius: 6px;
+}
+
+/* Forms (Register Page) */
+fieldset {
+    border: 2px solid #1e7b34;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    padding: 15px 20px;
+    background-color: #fafdfb;
+}
+
+legend {
+    font-weight: bold;
+    color: #1e7b34;
+    padding: 0 8px;
+}
+
+form p {
+    margin: 10px 0;
+}
+
+label {
+    display: inline-block;
+    width: 160px;
+    font-weight: bold;
+}
+
+label.inline-label {
+    width: auto;
+    font-weight: normal;
+    margin-right: 12px;
+}
+
+label.top-align {
+    vertical-align: top;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="url"],
+input[type="number"],
+select,
+textarea {
+    padding: 8px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+    background-color: lightyellow;
+    border: 2px solid #1e7b34;
+    outline: none;
+}
+
+input[type="submit"], input[type="reset"] {
+    background-color: #1e7b34;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: #145a26;
+}

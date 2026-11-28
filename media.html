@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Graphics and Media - Haleema Zafar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tables.html">Timetable</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a class="active" href="media.html">Media</a></li>
+    </ul>
+
+    <div class="container">
+        <h1>Graphics and Media</h1>
+
+        <h2>Canvas: a house</h2>
+        <canvas id="houseCanvas" width="500" height="300">
+            Your browser does not support the canvas element.
+        </canvas>
+        <script>
+            const c = document.getElementById("houseCanvas");
+            const ctx = c.getContext("2d");
+            ctx.fillStyle = "skyblue";
+            ctx.fillRect(0, 0, 500, 300);
+            ctx.beginPath();
+            ctx.moveTo(0, 250);
+            ctx.lineTo(500, 250);
+            ctx.strokeStyle = "darkgreen";
+            ctx.lineWidth = 4;
+            ctx.stroke();
+            ctx.fillStyle = "#d9a066";
+            ctx.fillRect(150, 140, 180, 110);
+            ctx.beginPath();
+            ctx.moveTo(130, 140);
+            ctx.lineTo(240, 70);
+            ctx.lineTo(350, 140);
+            ctx.closePath();
+            ctx.fillStyle = "brown";
+            ctx.fill();
+            ctx.fillStyle = "#5a3a1a";
+            ctx.fillRect(220, 190, 40, 60);
+            ctx.beginPath();
+            ctx.arc(430, 60, 35, 0, 2 * Math.PI);
+            ctx.fillStyle = "orange";
+            ctx.fill();
+            ctx.font = "24px Arial";
+            ctx.fillStyle = "black";
+            ctx.fillText("My House", 20, 40);
+        </script>
+
+        <h2>SVG: a house</h2>
+        <svg width="500" height="300">
+            <rect x="0" y="0" width="500" height="300" fill="skyblue" />
+            <line x1="0" y1="250" x2="500" y2="250" stroke="darkgreen" stroke-width="4" />
+            <rect x="150" y="140" width="180" height="110" fill="#d9a066" />
+            <polygon points="130,140 240,70 350,140" fill="brown" />
+            <rect x="220" y="190" width="40" height="60" fill="#5a3a1a" />
+            <circle cx="430" cy="60" r="35" fill="orange" />
+            <ellipse cx="80" cy="80" rx="50" ry="22" fill="white" />
+            <text x="20" y="280" font-size="24" fill="black">My House (SVG)</text>
+        </svg>
+
+        <h2>Video</h2>
+        <video width="400" height="226" controls poster="poster.png">
+            <source src="campus-tour.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <h2>Audio</h2>
+        <audio controls>
+            <source src="national-anthem.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h2>iframe: my Timetable page</h2>
+        <iframe src="tables.html" width="500" height="300" title="Timetable page"></iframe>
+    </div>
+</body>
+</html>
